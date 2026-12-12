@@ -1,0 +1,44 @@
+{
+ "id": 50852005,
+ "type": "story",
+ "author": "theorchid",
+ "created_at_i": 1796992085,
+ "title": "Show HN: A &quot;tiny&quot; thing",
+ "url": "https://example.com/a?x=1&y=2",
+ "text": "See also <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1</a><p>Second paragraph.",
+ "parent_id": null,
+ "story_id": 50852005,
+ "children": [
+  {
+   "id": 50852265,
+   "type": "comment",
+   "author": "alice",
+   "created_at_i": 1796993785,
+   "text": "First &gt; quoted<p>more",
+   "parent_id": 50852005,
+   "story_id": 50852005,
+   "children": [
+    {
+     "id": 50852400,
+     "type": "comment",
+     "author": "bob",
+     "created_at_i": 1796994000,
+     "text": "<i>Reply</i> with code:<p><pre><code>  let x = 1;\n  x &lt; 2\n</code></pre>",
+     "parent_id": 50852265,
+     "story_id": 50852005,
+     "children": []
+    }
+   ]
+  },
+  {
+   "id": 50852300,
+   "type": "comment",
+   "author": null,
+   "created_at_i": 1796993900,
+   "text": null,
+   "parent_id": 50852005,
+   "story_id": 50852005,
+   "children": []
+  }
+ ]
+}

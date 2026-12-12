@@ -1,0 +1,27 @@
+{
+ "hits": [
+  {
+   "objectID": "50852005",
+   "title": "Show HN: A &quot;tiny&quot; thing",
+   "url": "https://example.com/a",
+   "author": "theorchid",
+   "created_at_i": 1796992085,
+   "num_comments": 943,
+   "points": 1953
+  },
+  {
+   "objectID": "50857431",
+   "title": "Ask HN: What are you working on?",
+   "url": null,
+   "author": "whoishiring",
+   "created_at_i": 1797000000,
+   "num_comments": 0,
+   "points": 10
+  },
+  {
+   "objectID": "x",
+   "title": "broken",
+   "created_at_i": 1
+  }
+ ]
+}
