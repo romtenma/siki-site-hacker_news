@@ -13,8 +13,8 @@
 
 // Only types and the numbering helper come from the SDK, so the bundle holds this file's
 // code and that one small module.
-import { numberPosts } from 'siki-site-plugin-sdk/numbering'
-import type { BoardInfo, BoardRef, Post, SiteContext, SitePlugin, SiteRef, ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow } from 'siki-site-plugin-sdk'
+import { numberPosts } from '@romtenma/siki-site-plugin-sdk/numbering'
+import type { BoardInfo, BoardRef, Post, SiteContext, SitePlugin, SiteRef, ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow } from '@romtenma/siki-site-plugin-sdk'
 
 const HOST = 'news.ycombinator.com'
 const ORIGIN = `https://${HOST}`
