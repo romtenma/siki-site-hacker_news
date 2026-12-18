@@ -39,7 +39,7 @@ Node.js 20 以降が必要です。
 | `npm run validate` | ビルドしたうえで、package.json と `dist/index.js` を Siki と同じ規則で検査します。 |
 | `npm run pack` | 配布用の `release/hacker_news-<version>.siki-site.zip` を作り、SHA-256 を表示します。 |
 
-`v1.0.0` のようなタグを push すると、GitHub Actions（`release.yml`）が zip を作って Release に添付します。新しい版は、登録一覧（[romtenma/siki-site-plugins](https://github.com/romtenma/siki-site-plugins)）の `index.json` の `versions` に追加します。
+`v1.0.0` のようなタグを push すると、GitHub Actions（`release.yml`）が zip を作って Release に添付します。新しい版は、登録一覧（[sikiapp/siki-site-plugins](https://github.com/sikiapp/siki-site-plugins)）の `index.json` の `versions` に追加します。
 
 SDK（`siki-site-plugin-sdk`）は npm に公開されていないため、ビルド済みのものを `tools/siki-site-plugin-sdk/` に置いています。プラグインが SDK から使うのは型と `numberPosts`（`siki-site-plugin-sdk/numbering`）だけで、`dist/index.js` には `src/index.ts` のコードとその小さなモジュールだけが入ります。
 
